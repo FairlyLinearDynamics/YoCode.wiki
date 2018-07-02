@@ -1,6 +1,6 @@
 Welcome to the YoCode wiki!
 
-== Git process ==
+## Git process
 
 When working on an issue:
 
